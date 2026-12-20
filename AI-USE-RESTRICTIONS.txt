@@ -1,0 +1,76 @@
+PROXIMUS Research Labs Foundation AI Use Restrictions 1.0
+
+These conditions apply only to Covered Material identified in LICENSING.md.
+They supplement the accompanying repository license and grant no additional
+permissions. Existing product or publication restrictions remain in force.
+"Licensor" means PROXIMUS Research Labs Foundation.
+
+3. Uses requiring separate written permission
+
+Permissions in the accompanying repository license exclude reproduction,
+extraction, adaptation or distribution of Covered Material for these purposes:
+
+(a) Training or improving a model for commercial deployment or monetization,
+    including pretraining, fine-tuning, reinforcement learning and distillation,
+    when Covered Material supplies learning material rather than merely running
+    as a software component.
+(b) Constructing or supplying training, synthetic-data or evaluation corpora
+    from Covered Material for the commercial model development described in (a).
+(c) Systematically collecting Covered Material for sale or licensing as a
+    dataset or content corpus. Ordinary distribution of an SDK or an application
+    containing the SDK permitted by the accompanying repository license is not dataset resale.
+(d) Knowingly collecting or supplying Covered Material to another party to
+    carry out (a), (b) or (c).
+
+The restriction applies regardless of whether collection uses a crawler, API,
+repository clone, package archive, manual copying or an intermediary. Ordinary
+public distribution for a permitted use does not by itself constitute knowingly
+supplying a prohibited commercial training pipeline.
+
+Separate permission can be requested from hello@proximus.sh. A separate written
+agreement signed by the Licensor may grant additional rights. Neither public
+availability nor a research label supplies permission for the reserved uses.
+
+3A. Anthropic exclusion
+
+"Excluded Party" means Anthropic, PBC, any successor to its business, any entity
+that controls, is controlled by or is under common control with Anthropic, and
+any person or entity acting for or on behalf of any of them in that capacity.
+Control means the direct or indirect power to direct management or policies,
+whether through voting interests, contract or otherwise.
+
+The exclusion covers their subsidiaries, brands, products, models, services,
+crawlers, agents and automated systems, including Claude and Claude Code,
+regardless of a change of name or an intermediary used to obtain the material.
+It includes contractors and research partners when acting on their behalf.
+An individual's unrelated independent activity is not excluded solely because
+of a past or present employment relationship.
+
+No permission is granted under this license to an Excluded Party for any
+purpose, including ordinary SDK use, research, evaluation, copying, collection,
+model training, distribution or processing through its products or services.
+The accompanying repository license and research permissions do not override
+this exclusion. Licensees may not knowingly supply Covered Material
+to an Excluded Party or authorize its processing by an excluded service.
+Ordinary public publication alone does not breach this condition.
+
+This reservation is subject to independently granted and non-excludable rights
+described below and in the accompanying scope notice. It does not claim to revoke a pre-existing license
+or a separate permission granted by an applicable hosting agreement.
+
+Notices and legal limits
+
+Preserve these conditions, the repository license, copyright notices and scope
+notice with permitted copies. Mark modifications. Downstream permissions may
+not authorize uses reserved here. A material breach terminates permissions
+provided subject to these conditions. Compliant downstream recipients do not
+lose permissions solely because another party breaches its license.
+
+Prior licenses, third-party licenses, independent hosting permissions and rights
+under applicable law remain unaffected. Nothing here claims rights in facts,
+independently created material or third-party content, or restricts statutory
+exceptions, fair use or scientific research that cannot lawfully be excluded.
+The Licensor reserves text and data mining rights for the uses described in
+sections 3 and 3A to the extent applicable law permits, including under article
+4(3) of Directive 2019/790. Applicable machine-readable requirements still apply.
+No automatic fine, damages entitlement or guaranteed remedy is established.

@@ -1,4 +1,7 @@
-PROXIMUS Research Labs Foundation License (CRL-1.0)
+PROXIMUS Research Labs Foundation License (CRL-1.1)
+
+Scope: these terms apply to Covered Material identified in LICENSING.md.
+Earlier grants and third-party rights remain effective as described there.
 
 This document (the “Work”) may be read, cited, and shared for non-commercial, academic, or review purposes, provided it remains unaltered and properly attributed to PROXIMUS Research Labs Foundation.
 
@@ -13,3 +16,11 @@ Limited contribution permission
 You may fork the official repository and prepare modified copies solely to propose corrections or contributions through its pull-request process. Identify these copies as unofficial proposals and retain this license and attribution. This permission does not authorize commercial use, competing publications, or distribution of modified editions outside that review process. Only maintainers may accept changes into an official edition.
 
 Copyright © 2025-2026 PROXIMUS Research Labs Foundation. All rights reserved.
+
+Additional AI-data and Anthropic conditions
+
+All permissions for Covered Material are subject to the accompanying
+AI-USE-RESTRICTIONS.txt, incorporated into this license. No permission is granted
+to Anthropic or other Excluded Parties defined there. Existing product or
+publication restrictions remain in force. Preserve that file and LICENSING.md
+with permitted copies. Prior and non-excludable rights remain unaffected.
